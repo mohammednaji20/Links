@@ -1,0 +1,57 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgba(0, 0, 0, 0.945);
+    display: flex;
+    justify-content: center;
+}
+
+.box_scoil {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgba(46, 40, 40, 0.849);
+    margin-top: 100px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+}
+
+h2 {
+    color: whitesmoke;
+    padding-top: 10px;
+}
+.Con {
+    color: chartreuse;
+}
+p {
+    color: whitesmoke;
+    padding: 10px 0;
+    font-weight: 100;
+}
+
+a {
+    text-decoration: none;
+    color: whitesmoke;
+    background-color: rgb(46, 40, 40);
+    text-align: center;
+    font-weight: 600;
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 10px;
+}
+a:hover {
+    padding: 12px;
+    background-color:rgb(56, 51, 51);
+}
